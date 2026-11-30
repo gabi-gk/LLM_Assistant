@@ -55,8 +55,8 @@ SERVER
 - Requires an NVIDIA GPU and nvidia-container-toolkit to host
 - Defaults to localhost (127.0.0.1), can be modified to LAN (0.0.0.0) but there is no authentication so it is not advised
 - To build and run:
-    docker build -t marvin_server .
-    docker run --rm --gpus all -p 8000:8000 -v ./models:/models:ro marvin_server    
+    docker build -f server/Dockerfile -t marvin_server .
+    docker run --rm --gpus all -p 8000:8000 -v ./models:/models:ro marvin_server
 
 Project Structure
     agent/ - the main agent loop and tool definition registry
